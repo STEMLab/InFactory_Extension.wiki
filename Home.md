@@ -1,4 +1,4 @@
-#What is InFactory_Extension?
+# What is InFactory_Extension?
 
 InFactory_Extension includes 3 extension modules(Non-Navigable Space, Public Safety, Textured Surface) in InFactory.
 Please refer to [InFactory_Wiki](https://github.com/STEMLab/InFactory/wiki) for the basic usage of InFactory_Extension.
