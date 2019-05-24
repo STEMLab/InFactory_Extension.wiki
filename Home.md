@@ -31,11 +31,11 @@ Non-Navigable Space moudule is Obstacle re
       "name" : “cell1",
       "description": “blah blah blah",
       "class":"1000",
-    "function":"1000",
-    "usage":"1000",
-    "obstacleType":"1024",
-    "patialboundedBy" : ""
-    “partialboundedBy" : [“cb1", “cb2","cb3"]
+      "function":"1000",
+      "usage":"1000",
+      "obstacleType":"1024",
+      "patialboundedBy" : ""
+      “partialboundedBy" : [“cb1", “cb2","cb3"]
    }
 }
 ```
