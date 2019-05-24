@@ -11,24 +11,24 @@ Non-Navigable Space moudule is Obstacle re
 ###NonNavigableSpace
 ```
 {
-   “type" : "CellSpace",
+   “type" : "NonNavigableSpace",
    “id" : “c1",
    “parentId" : “psf1",
    “docId" : “doc1",
    “geometry" : {
-     // the data of the attribute 'cellspaceGeometry' will be described at here
+     // the data of the attribute 'NonNavigableSpaceGeometry' will be described at here
      // the type of the geometry
       “type" : “Solid|Surface",
       “coordinates" : [] | “wkt",
     // the data of the geometry need to be described in WKT String
       “properties" : {
-    // the data of the attribute of 'cellspaceGeometry' will be described at here
+    // the data of the attribute of 'NonNavigableSpaceGeometry' will be described at here
     // the identifier of the geometry feature
          “id" : “cg1"
       }
    },
    “properties" : {
-      "name" : “cell1",
+      "name" : “nonNavigableSpace1",
       "description": “blah blah blah",
       "class":"1000",
       "function":"1000",
@@ -39,8 +39,40 @@ Non-Navigable Space moudule is Obstacle re
    }
 }
 ```
-
 [Non-Navigable Space Schema](http://www.indoorgml.net/extensions/indoorgmlnonnavispace.xsd)
 ## Extension for Public Safety
+###PublicSafetyDoor
+```
+{
+   “type" : "PublicSafetyDoor",
+   “id" : “c1",
+   “parentId" : “psf1",
+   “docId" : “doc1",
+   “geometry" : {
+     // the data of the attribute 'PublicSafetyDoorGeometry' will be described at here
+     // the type of the geometry
+      “type" : “Solid|Surface",
+      “coordinates" : [] | “wkt",
+    // the data of the geometry need to be described in WKT String
+      “properties" : {
+    // the data of the attribute of 'PublicSafetyDoorGeometry' will be described at here
+    // the identifier of the geometry feature
+         “id" : “cg1"
+      }
+   },
+   “properties" : {
+      "name" : “publicSafetyDoor1",
+      "description": “blah blah blah",
+      "duality":"T1"
+   },
+   "DoorHandling":"Right",
+   "DoorSwing":"Inswing",
+   "FireEscape":"True",
+   "LockType":"SimpleLock",
+   "Material":"Wood",
+   "SizeHeight":10,
+   "SizeWidth":10
+}
+```
 
 ## Extension for Textured Surface
