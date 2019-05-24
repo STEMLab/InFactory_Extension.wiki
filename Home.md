@@ -8,7 +8,7 @@ You need to know the JSON format to use the 3 extension modules supported by InF
 ## Extension for Non-Navigable Space
 Non-Navigable Space moudule is Obstacle re
 
-###NonNavigableSpace
+### NonNavigableSpace
 ```
 {
    "type" : "NonNavigableSpace",
@@ -35,13 +35,13 @@ Non-Navigable Space moudule is Obstacle re
       "usage" : "1000",
       "obstacleType" : "1024",
       "patialboundedBy" : ""
-      “partialboundedBy" : [“cb1", “cb2","cb3"]
+      "partialboundedBy" : [“cb1", “cb2","cb3"]
    }
 }
 ```
 [Non-Navigable Space Schema](http://www.indoorgml.net/extensions/indoorgmlnonnavispace.xsd)
 ## Extension for Public Safety
-###PublicSafetyDoor
+### PublicSafetyDoor
 ```
 {
    “type" : "PublicSafetyDoor",
@@ -74,5 +74,11 @@ Non-Navigable Space moudule is Obstacle re
    "SizeWidth":10
 }
 ```
+### PublicSafetyWindow
+### PublicSafetyHatch
+### PublicSafetyRoom
+### PublicSafetyElevator
+### PublicSafetyStair
+### PublicSafetyIndoorInstallation
 
 ## Extension for Textured Surface
