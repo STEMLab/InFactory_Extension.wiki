@@ -11,29 +11,29 @@ Non-Navigable Space moudule is Obstacle re
 ###NonNavigableSpace
 ```
 {
-   “type" : "NonNavigableSpace",
-   “id" : “c1",
-   “parentId" : “psf1",
-   “docId" : “doc1",
-   “geometry" : {
+   "type" : "NonNavigableSpace",
+   "id" : "c1",
+   "parentId" : "psf1",
+   "docId" : "doc1",
+   "geometry" : {
      // the data of the attribute 'NonNavigableSpaceGeometry' will be described at here
      // the type of the geometry
-      “type" : “Solid|Surface",
-      “coordinates" : [] | “wkt",
+      "type" : "Solid|Surface",
+      "coordinates" : [] | "wkt",
     // the data of the geometry need to be described in WKT String
-      “properties" : {
+      "properties" : {
     // the data of the attribute of 'NonNavigableSpaceGeometry' will be described at here
     // the identifier of the geometry feature
-         “id" : “cg1"
+         "id" : "cg1"
       }
    },
-   “properties" : {
-      "name" : “nonNavigableSpace1",
-      "description": “blah blah blah",
-      "class":"1000",
-      "function":"1000",
-      "usage":"1000",
-      "obstacleType":"1024",
+   "properties" : {
+      "name" : "nonNavigableSpace1",
+      "description" : "blah blah blah",
+      "class" : "1000",
+      "function" : "1000",
+      "usage" : "1000",
+      "obstacleType" : "1024",
       "patialboundedBy" : ""
       “partialboundedBy" : [“cb1", “cb2","cb3"]
    }
