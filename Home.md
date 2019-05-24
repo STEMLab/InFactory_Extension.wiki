@@ -6,7 +6,18 @@ You need to know the JSON format to use the 3 extension modules supported by InF
 
 # JSON format
 ## Extension for Non-Navigable Space
-Non-Navigable Space moudul is 
+Non-Navigable Space moudule is Obstacle re
+
+###NonNavigableSpace
+```
+{
+   "docId" : "", // which document contains this elements
+   "type" : "", // which type of IndoorGML complex feature
+   "id" : "",  // identifier of IndoorGML
+   "parentId" : ""  // the identifier of the element which has the association relationship with this element.
+}
+```
+
 [Non-Navigable Space Schema](http://www.indoorgml.net/extensions/indoorgmlnonnavispace.xsd)
 ## Extension for Public Safety
 
