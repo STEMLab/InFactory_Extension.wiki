@@ -64,9 +64,9 @@ Non-Navigable Space moudule is Obstacle re
       "description": “blah blah blah",
       "duality":"T1"
    },
-   "DoorHandling":"Right",
-   "DoorSwing":"Inswing",
-   "FireEscape":"True",
+   "DoorHandling":"Right | Left",
+   "DoorSwing":"Inswing | Outswing",
+   "FireEscape":"True | False",
    "LockType":"SimpleLock",
    "Material":"Wood",
    "SizeHeight":10,
@@ -81,13 +81,13 @@ Non-Navigable Space moudule is Obstacle re
    “parentId" : “psf1",
    “docId" : “doc1",
    “geometry" : {
-     // the data of the attribute 'PublicSafetyDoorGeometry' will be described at here
+     // the data of the attribute 'PublicSafetyWindowGeometry' will be described at here
      // the type of the geometry
-      “type" : “Solid|Surface",
+      “type" : “Solid | Surface",
       “coordinates" : [] | “wkt",
     // the data of the geometry need to be described in WKT String
       “properties" : {
-    // the data of the attribute of 'PublicSafetyDoorGeometry' will be described at here
+    // the data of the attribute of 'PublicSafetyWindowGeometry' will be described at here
     // the identifier of the geometry feature
          “id" : “cg1"
       }
@@ -97,25 +97,133 @@ Non-Navigable Space moudule is Obstacle re
       "description": “blah blah blah",
       "duality":"T1"
    },
-   "FireEscape":"True",
+   "FireEscape":"True"|"False",
    "LockType":"SimpleLock",
-   "Openable":"True",
-   "Material":"SimpleLock",
+   "Openable":"True"|"False",
+   "Material":"Glass",
    "SizeHeight":10,
    "SizeWidth":10,
-   "WindowHandling":Right
+   "WindowHandling":"Right"|"Left"
+}
+```
+### PublicSafetyHatch
+```
+{
+   “type" : "PublicSafetyHatch",
+   “id" : “c1",
+   “parentId" : “psf1",
+   “docId" : “doc1",
+   “geometry" : {
+     // the data of the attribute 'PublicSafetyHatchGeometry' will be described at here
+     // the type of the geometry
+      “type" : “Solid|Surface",
+      “coordinates" : [] | “wkt",
+    // the data of the geometry need to be described in WKT String
+      “properties" : {
+    // the data of the attribute of 'PublicSafetyHatchGeometry' will be described at here
+    // the identifier of the geometry feature
+         “id" : “cg1"
+      }
+   },
+   “properties" : {
+      "name" : “PublicSafetyHatch1",
+      "description": “blah blah blah",
+      "duality":"T1"
+   },
+   "FireEscape":"True | False",
+   "HatchLocation":"Ceiling",
+   "LockType":"SimpleLock",
+   "Openable":"True | False",
+   "Material":"Glass",
+   "SizeHeight":10,
+   "SizeWidth":10,
+   "WindowHandling":"Right | Left"
 }
 ```
 
-
-### PublicSafetyHatch
-
-
 ### PublicSafetyRoom
-
+```
+{
+   “type" : "PublicSafetyRoom",
+   “id" : “c1",
+   “parentId" : “psf1",
+   “docId" : “doc1",
+   “geometry" : {
+     // the data of the attribute 'cellspaceGeometry' will be described at here
+     // the type of the geometry
+      “type" : “Solid|Surface",
+      “coordinates" : [] | “wkt",
+    // the data of the geometry need to be described in WKT String
+      “properties" : {
+    // the data of the attribute of 'cellspaceGeometry' will be described at here
+    // the identifier of the geometry feature
+         “id" : “cg1"
+      }
+   },
+   “properties" : {
+      “name" : “PublicSafetyRoom1",
+      “description": “blah blah blah",
+      "class":"1000",
+      "function":"1000",
+      "usage":"1000",
+      "PSRoomType":"Medical"|"Security",
+      “partialboundedBy" : [“cb1", “cb2","cb3"]
+   }
+}
+```
 
 ### PublicSafetyElevator
+```
+{
+   “type" : "PublicSafetyElevator",
+   “id" : “c1",
+   “parentId" : “psf1",
+   “docId" : “doc1",
+   “geometry" : {
+     // the data of the attribute 'PublicSafetyElevatorGeometry' will be described at here
+     // the type of the geometry
+      “type" : “Solid|Surface",
+      “coordinates" : [] | “wkt",
+    // the data of the geometry need to be described in WKT String
+      “properties" : {
+    // the data of the attribute of 'PublicSafetyElevatorGeometry' will be described at here
+    // the identifier of the geometry feature
+         “id" : “cg1"
+      }
+   },
+   “properties" : {
+      “name" : “cell1",
+      “description": “blah blah blah",
+      “partialboundedBy" : [“cb1", “cb2","cb3"]
+   }
+}
+```
 ### PublicSafetyStair
+```
+{
+   “type" : "PublicSafetyStair",
+   “id" : “c1",
+   “parentId" : “psf1",
+   “docId" : “doc1",
+   “geometry" : {
+     // the data of the attribute 'PublicSafetyStairGeometry' will be described at here
+     // the type of the geometry
+      “type" : “Solid|Surface",
+      “coordinates" : [] | “wkt",
+    // the data of the geometry need to be described in WKT String
+      “properties" : {
+    // the data of the attribute of 'PublicSafetyStairGeometry' will be described at here
+    // the identifier of the geometry feature
+         “id" : “cg1"
+      }
+   },
+   “properties" : {
+      “name" : “PublicSafetyStair1",
+      “description": “blah blah blah",
+      “partialboundedBy" : [“cb1", “cb2","cb3"]
+   }
+}
+```
 ### PublicSafetyIndoorInstallation
 
 ## Extension for Textured Surface
