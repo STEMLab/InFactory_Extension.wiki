@@ -28,7 +28,7 @@ Non-Navigable Space moudule is Obstacle re
       }
    },
    "properties" : {
-      "name" : "nonNavigableSpace1",
+      "name" : "NonNavigableSpace1",
       "description" : "blah blah blah",
       "class" : "1000",
       "function" : "1000",
@@ -225,5 +225,53 @@ Non-Navigable Space moudule is Obstacle re
 }
 ```
 ### PublicSafetyIndoorInstallation
-
+```
+{
+   “type":"PublicSafetyIndoorInstallation",
+   “id" : “s1",
+   “parentId" : “n1",
+   “docId" : “doc1",
+   “geometry" : {
+      “type" : “Point",
+      “coordinates" : [],
+      “properties" : {
+         “id" : “sg1"
+      }
+   },
+   "properties" : {
+      “name" : “s1",
+      “description" : “PublicSafetyIndoorInstallation",
+      “duality" : “c1",
+      “connects" : [“t1"],
+      "PSLegend":"AlarmAndDetectors"
+   }
+}
+```
 ## Extension for Textured Surface
+```
+{
+   "id" : "textureimage1",
+   "parentId" : "d874e041-69a3-4112-b91b-9554478a3b9d",
+   "docId" : "db174b3c-e8de-49b4-aeb7-407e61d1fbe3",
+   "type" : "TextureSurface",
+   "geometry" : {
+      "type" : "Surface",
+      "coordinates" : []",
+      "properties" : {
+         "id" : "CBG-CORRIDORSIDE-DOOR1",
+         "type" : "wkt",
+         "extrude" : "false"
+      }
+   },
+   "properties" : {
+      "name":"textureimage1-DOOR1",
+      "description":"",
+      "duality":"T1"
+   },
+   "TextureCoordinate" : {
+      "type" : "Surface",
+      "coordinates" : []
+   }, 
+   "TextureImage":"textureimage1.png"
+}
+```
