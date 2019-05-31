@@ -6,7 +6,7 @@ You need to know the JSON format to use the 3 extension modules supported by InF
 
 # JSON format
 ## Extension for Non-Navigable Space
-Non-Navigable Space moudule is Obstacle re
+Non-Navigable Space represents the space occupied by obstacles.
 
 ### NonNavigableSpace
 ```
